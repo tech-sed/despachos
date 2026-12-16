@@ -1,0 +1,22 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: despachos
+  title: Despachos
+  description: "Aplicación Next.js de seguimiento de despachos (exportación OTIF y sincronización con Drive), con base en Supabase y despliegue en Vercel."
+  labels:
+    tech-sed.com/tier: "3"
+    tech-sed.com/business-type: support
+  annotations:
+    github.com/project-slug: tech-sed/despachos
+    backstage.io/source-location: url:https://github.com/tech-sed/despachos/tree/main/
+  tags:
+    - nextjs
+    - react
+    - typescript
+    - supabase
+    - vercel
+spec:
+  type: website
+  owner: group:default/development
+  lifecycle: experimental
